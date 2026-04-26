@@ -1,6 +1,5 @@
 # Deep Learning EEG Sleep Stage Classification Ablation Study
 
-## Introduction
 This project uses a 1D Residual Convolutional Neural Network to perform an ablation study on sleep stage classification. The primary objective is to evaluate whether integrating body temperature data alongside traditional EEG signals improves the neural network's ability to accurately classify sleep stages. 
 
 ## Dataset
